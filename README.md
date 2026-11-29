@@ -1,2 +1,2 @@
-# Student-Survey-Analytics-of-galactic-ml
+# Student Feedback Dashboard — Power BI Survey Analytics (Galactic ML)
 yesss
